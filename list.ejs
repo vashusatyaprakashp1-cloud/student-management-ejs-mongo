@@ -1,0 +1,16 @@
+<h1>Student List</h1>
+
+<% if (students.length > 0) { %>
+    <ul>
+        <% students.forEach(s => { %>
+            <li>
+                <%= s.name %> - <%= s.email %> - <%= s.course %>
+                <a href="/delete/<%= s._id %>">Delete</a>
+            </li>
+        <% }) %>
+    </ul>
+<% } else { %>
+    <p>No record found</p>
+<% } %>
+
+<a href="/">Add New</a>
